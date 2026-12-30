@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.xperimentworld8_byte.twa",
+    "sha256_cert_fingerprints": ["E5:B4:E2:D5:AE:9C:A4:4D:95:F6:87:62:8D:C5:66:8C:BE:24:B7:CD:42:F2:44:6B:99:B2:45:0D:4D:9E:72:D6"]
+  }
+}]
