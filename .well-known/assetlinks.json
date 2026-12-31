@@ -3,6 +3,10 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.xperimentworld8_byte.twa",
-    "sha256_cert_fingerprints": ["E5:B4:E2:D5:AE:9C:A4:4D:95:F6:87:62:8D:C5:66:8C:BE:24:B7:CD:42:F2:44:6B:99:B2:45:0D:4D:9E:72:D6"]
+    "sha256_cert_fingerprints": [
+      "E5:B4:E2:D5:AE:9C:A4:4D:95:F6:87:62:8D:C5:66:8C:BE:24:B7:CD:42:F2:44:6B:99:B2:45:0D:4D:9E:72:D6",
+      "3F:F3:FB:5E:EC:1C:AF:26:31:7F:DA:1F:1D:70:8E:38:ED:B0:00:82:D5:B1:67:B7:20:2F:03:05:3F:D5:FD:80",
+      "D1:5E:E6:A2:5C:FA:A6:D9:03:59:7C:EC:D6:B6:EC:33:42:8D:44:99:94:37:0E:2F:61:70:75:D9:2E:C4:91:C9"
+    ]
   }
 }]
